@@ -2,7 +2,8 @@
 
 * Create a folder for your project
 * Get [Leaflet](http://leafletjs.com/download.html) 🍃 
-* Unzip Leaflet and copy all the files to your project folder 🤐 
+* Unzip 🤐 the Leaflet download
+* Copy `images/`, `leaflet.js` and `leaflet.css` to your project folder
 * Create a file `index.html` in your project folder
 
 ```
