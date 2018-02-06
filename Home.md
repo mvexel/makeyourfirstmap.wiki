@@ -60,13 +60,10 @@ This line of JavaScript initializes a new variable `map` and assign it a new ins
 
 # Adding a base layer to your map 🗺 
 
-Our map is still empty. Let's change that.
-
+Our map is still empty. Let's change that. We need to add a **layer** to the map. For the base layer, we will use the tiles we created, using a Leaflet `tileLayer`. Add this to your bottom JavaScript section, just below the `var map...` line:
 ```
-<script type="text/javascript">
-    // Initialize a new Leaflet Map object
-    var map = new L.map("map_container"); 
-    // Set the map's initial view
-    map.setView([40.7393, -111.8542], 15);
-</script>
+    L.tileLayer('http://c.sm.mapstack.stamen.com/(terrain,$fff[difference],$000[@10],$fff[hsl-saturation],$550066[hsl-color])[color-burn]/{z}/{x}/{y}.png', {
+            attribution: 'Map data &copy; <a href="http://openstreetmap.org">OpenStreetMap</a> contributors',
+            maxZoom: 19,
+        }).addTo(map);
 ```
