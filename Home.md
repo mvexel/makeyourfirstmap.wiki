@@ -1,4 +1,4 @@
-# 1. Setting up 👶 
+# Setting up 👶 
 
 * Create a folder for your project
 * Get [Leaflet](http://leafletjs.com/download.html) 🍃 
@@ -21,7 +21,7 @@
 Your folder should now look something like this: 
 ![](https://user-images.githubusercontent.com/120452/35888170-0f967faa-0b54-11e8-8ff9-7855b2813a15.png)
 
-# Add Leaflet to your page
+# Add Leaflet to your page 🍃 
 
 Next, we need to include the CSS (styles) and JavaScript to our page to enable Leaflet. Add this to your `head` section:
 
@@ -42,4 +42,18 @@ Finally, we need to wake Leaflet up and connect it to your `<div>`. Add the foll
 <script type="text/javascript">
     var map = new L.map("map_container");
 </script>
+```
+
+This line of JavaScript initializes a new variable `map` and assign it a new instance of a Leaflet map object (`L.map`).
+
+# Style 🎨 the map container
+
+`<div>` elements don't have any size by default. In order to make our map visible, we need to give the element at least a height. We need to add a small CSS section to our page to do this:
+
+```html
+<style type="text/css">
+    #map_container {
+        height: 600px;
+    }
+</style>
 ```
