@@ -86,11 +86,11 @@ Our map already looks pretty nifty! but still a little empty.
 
 ![](https://user-images.githubusercontent.com/120452/35889575-5ecd3a1e-0b59-11e8-97c9-65a6ac453737.png)
 
-# Adding 🚌stops
+# Adding 🚌 stops
 
 Let's add a useful information layer to our map! Leaflet lets us work with GeoJSON files. GeoJSON is a common file format for exchanging geospatial data. 
 
-Let's add the locations of some UTA bus stops to our map. We have a [small GeoJSON file containing that information](https://github.com/mvexel/makeyourfirstmap/blob/master/geojson/bus-stops-slc.geojson).
+We will add the locations of some UTA bus stops to our map. We have a [small GeoJSON file containing that information](https://github.com/mvexel/makeyourfirstmap/blob/master/geojson/bus-stops-slc.geojson).
 
 Leaflet cannot load GeoJSON files directly. A simple trick is to 'wrap' your GeoJSON in a Javascript variable. That way, we can read the GeoJSON by referring to that variable.
 
@@ -109,19 +109,47 @@ We need to include this file in our page. Add this line right below your Leaflet
 Finally, we add the GeoJSON as a layer to our Leaflet map! Add this to your page, right underneath where you defined your `tileLayer`:
 
 ``` 
-    // Add the GeoJSON layer
-    L.geoJson(bus_stops_geojson, {
-        // pointToLayer defines how a point in our data file
-        // shows up on our map
-        pointToLayer: function(feature, latlng) {
-            // we want it to show up as a marker, using our bus icon
-            var marker = L.marker(latlng, {icon: busIcon});
-            // and when we click on it, it should show the stop name
-            marker.bindPopup(feature.properties.StopName);
-            return marker;
-        }
-    }).addTo(map);
+L.geoJson(bus_stops_geojson).addTo(map);
 ```
 
+As you can see, we can now simply use our newly created `bus_stops_geojson` Javascript variable to feed our GeoJSON into the layer.
+
+Let's reload the page.
+
+![](https://user-images.githubusercontent.com/120452/35890382-d254eb82-0b5c-11e8-9458-5a46c2c72680.png)
+
+Ta-da!
 
 # Bonus: Nicer markers 🖼 
+
+A pretty map deserves pretty symbols. The generic-looking marker icon Leaflet gives us is not so great. Wouldn't it be much nicer to have, for example, a bus icon in a color that complements our map design? 
+
+We can tell Leaflet to use any image we want as a marker icon. We just need to define an `Icon` and tell the GeoJSON layer to use it. 
+
+To define the `Icon`, we include this code **above** the GeoJSON layer.
+
+```
+// Define a Leaflet Icon for our bus
+var busIcon = L.icon({
+    iconUrl: 'images/bus_icon.png',
+});
+
+Then we need to tell the GeoJSON layer to use it, instead of the default marker symbol. Replace your GeoJSON layer code with this:
+
+```
+L.geoJson(bus_stops_geojson, {
+    pointToLayer: function(feature, latlng) {
+        var marker = L.marker(latlng, {icon: busIcon});
+        marker.bindPopup(feature.properties.StopName);
+        return marker;
+    }
+}).addTo(map);
+```
+
+We pass a `pointToLayer` function as an option to the GeoJSON layer. This function tells the layer how to transform the GeoJSON data to a map layer. Here, we tell it to use our new icon, and also to use the field `StopName` from the GeoJSON to display when our users click the icon:
+
+![](https://user-images.githubusercontent.com/120452/35890810-78d44218-0b5e-11e8-9536-158923e1aeee.png)
+
+NICE!
+
+That's it for now -- I hope you had fun! Please send your comments and questions to me at m@rtijn.org - thanks!
