@@ -2,7 +2,8 @@
 
 * Create a folder for your project
 * Get [Leaflet](http://leafletjs.com/download.html) 🍃 
-* Create a file `index.html`
+* Unzip Leaflet and copy all the files to your project folder 🤐 
+* Create a file `index.html` in your project folder
 
 ```
 <!DOCTYPE html>
@@ -16,3 +17,6 @@
 </body>
 </html>
 ```
+Your folder should now look something like this:
+!https://user-images.githubusercontent.com/120452/35888170-0f967faa-0b54-11e8-8ff9-7855b2813a15.png!
+
