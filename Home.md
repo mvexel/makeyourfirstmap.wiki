@@ -57,3 +57,16 @@ This line of JavaScript initializes a new variable `map` and assign it a new ins
     }
 </style>
 ```
+
+# Adding a base layer to your map 🗺 
+
+Our map is still empty. Let's change that.
+
+```
+<script type="text/javascript">
+    // Initialize a new Leaflet Map object
+    var map = new L.map("map_container"); 
+    // Set the map's initial view
+    map.setView([40.7393, -111.8542], 15);
+</script>
+```
