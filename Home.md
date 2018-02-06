@@ -72,10 +72,56 @@ For our first map layer, we will use the tiles we created in MapStack, using a L
 
 ```
 L.tileLayer('http://c.sm.mapstack.stamen.com/(terrain,$fff[difference],$000[@10],$fff[hsl-saturation],$550066[hsl-color])[color-burn]/{z}/{x}/{y}.png', {
-    attribution: 'Map data &copy; <a href="http://openstreetmap.org">OpenStreetMap</a> contributors',
+    attribution: 'Map data &copy; <a href="http://openstreetmap.org">OpenStreetMap</a> contributors. Tiles from Stamen MapStack.',
     maxZoom: 19,
 }).addTo(map);
 ```
 
 A long line! That's because a `tileLayer` needs some pieces of information to work:
+
 * The **URL** where to look for the tile images. Leaflet uses `{z}`, `{x}` and `{y}` as placeholders for the zoom level and x/y coordinates. Leaflet will then figure out what values to put there and load the correct tile image.
+* Layer **properties**. These are technically optional and the map will load without them. To use OpenStreetMap maps, we do however need to provide *attribution*, and it's also nice to attribute Stamen for using their MapStack. We also set the maximum zoom level, so that users won't be able to zoom in to where there are no tiles.
+
+Our map already looks pretty nifty! but still a little empty.
+
+![](https://user-images.githubusercontent.com/120452/35889575-5ecd3a1e-0b59-11e8-97c9-65a6ac453737.png)
+
+# Adding 🚌stops
+
+Let's add a useful information layer to our map! Leaflet lets us work with GeoJSON files. GeoJSON is a common file format for exchanging geospatial data. 
+
+Let's add the locations of some UTA bus stops to our map. We have a [small GeoJSON file containing that information](https://github.com/mvexel/makeyourfirstmap/blob/master/geojson/bus-stops-slc.geojson).
+
+Leaflet cannot load GeoJSON files directly. A simple trick is to 'wrap' your GeoJSON in a Javascript variable. That way, we can read the GeoJSON by referring to that variable.
+
+Create a new file `bus_stops_slc.js` in your project folder:
+
+```
+var bus_stops_geojson = [PASTE GEOJSON HERE]
+```
+
+We need to include this file in our page. Add this line right below your Leaflet file includes:
+
+```
+<script src="bus_stops_slc.js"></script>
+```
+
+Finally, we add the GeoJSON as a layer to our Leaflet map! Add this to your page, right underneath where you defined your `tileLayer`:
+
+``` 
+    // Add the GeoJSON layer
+    L.geoJson(bus_stops_geojson, {
+        // pointToLayer defines how a point in our data file
+        // shows up on our map
+        pointToLayer: function(feature, latlng) {
+            // we want it to show up as a marker, using our bus icon
+            var marker = L.marker(latlng, {icon: busIcon});
+            // and when we click on it, it should show the stop name
+            marker.bindPopup(feature.properties.StopName);
+            return marker;
+        }
+    }).addTo(map);
+```
+
+
+# Bonus: Nicer markers 🖼 
