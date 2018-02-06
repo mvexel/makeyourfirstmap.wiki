@@ -21,3 +21,25 @@
 Your folder should now look something like this: 
 ![](https://user-images.githubusercontent.com/120452/35888170-0f967faa-0b54-11e8-8ff9-7855b2813a15.png)
 
+# Add Leaflet to your page
+
+Next, we need to include the CSS (styles) and JavaScript to our page to enable Leaflet. Add this to your `head` section:
+
+```
+<link rel="stylesheet" href="leaflet.css"></style>
+<script src="leaflet.js"></script>
+```
+
+The page also needs a place for the map to live. Leaflet needs a `<div>` element for this. It has to have an `id` so that Leaflet knows how to find it.
+
+Add this to your `body`:
+
+`<div id="map_container"></div>`
+
+Finally, we need to wake Leaflet up and connect it to your `<div>`. Add the following bit of JavaScript to the end of your page, just before `</body>`:
+
+```JavaScript
+<script type="text/javascript">
+    var map = new L.map("map_container");
+</script>
+```
