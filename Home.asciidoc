@@ -1,0 +1,18 @@
+# 1. Setting up 👶 
+
+* Create a folder for your project
+* Get [Leaflet](http://leafletjs.com/download.html) 🍃 
+* Create a file `index.html`
+
+```
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Let's Make A Map!</title>
+</head>
+<body>
+<h1>Salt Lake City Bus Stops</h1>
+<div id="map_container"></div>
+</body>
+</html>
+```
