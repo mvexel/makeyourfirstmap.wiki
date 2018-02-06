@@ -68,7 +68,7 @@ To define the initial location, add the following line to your code, right below
 map.setView([40.7393, -111.8542], 15);
 ```
 
-For our first map layer, we will use the tiles we created in MapStack, using a Leaflet `tileLayer`. Add this to your bottom JavaScript section, just below the `var map...` line:
+For our first map layer, we will use the tiles we [created in MapStack](http://mapstack.stamen.com/edit.html#terrain[invert=1,bright=-10,sat=0,tint=$550066@100,comp=color-burn]/11/37.7384/-122.5065), using a Leaflet `tileLayer`. Add this to your bottom JavaScript section, just below the `var map...` line:
 
 ```
 L.tileLayer('http://c.sm.mapstack.stamen.com/(terrain,$fff[difference],$000[@10],$fff[hsl-saturation],$550066[hsl-color])[color-burn]/{z}/{x}/{y}.png', {
