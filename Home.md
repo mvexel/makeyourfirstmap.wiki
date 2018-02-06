@@ -17,5 +17,6 @@
 </body>
 </html>
 ```
-Your folder should now look something like this: !https://user-images.githubusercontent.com/120452/35888170-0f967faa-0b54-11e8-8ff9-7855b2813a15.png!
+Your folder should now look something like this: 
+![](https://user-images.githubusercontent.com/120452/35888170-0f967faa-0b54-11e8-8ff9-7855b2813a15.png)
 
