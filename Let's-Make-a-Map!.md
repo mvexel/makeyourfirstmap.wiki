@@ -131,7 +131,9 @@ Ta-da!
 
 # Bonus: Nicer markers 🖼 
 
-A pretty map deserves pretty symbols. The generic-looking marker icon Leaflet gives us is not so great. Wouldn't it be much nicer to have, for example, a bus icon in a color that complements our map design? 
+A pretty map deserves pretty symbols. The generic-looking marker icon Leaflet gives us is not so great. Wouldn't it be much nicer to have, for example, a bus icon in a color that complements our map design? Like [this one](https://github.com/mvexel/makeyourfirstmap/blob/master/images/bus_icon.png)?
+
+![](https://github.com/mvexel/makeyourfirstmap/blob/master/images/bus_icon.png)
 
 We can tell Leaflet to use any image we want as a marker icon. We just need to define an `Icon` and tell the GeoJSON layer to use it. 
 
