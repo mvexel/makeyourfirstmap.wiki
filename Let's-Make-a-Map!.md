@@ -142,6 +142,7 @@ To define the `Icon`, we include this code **above** the GeoJSON layer.
 var busIcon = L.icon({
     iconUrl: 'images/bus_icon.png',
 });
+```
 
 Then we need to tell the GeoJSON layer to use it, instead of the default marker symbol. Replace your GeoJSON layer code with this:
 
