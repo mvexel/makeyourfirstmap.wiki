@@ -1,4 +1,6 @@
-Today, we will learn how to make a web map using free and open tools and data! All you need to get started is a computer, an internet connection and some basic web skills. When you're done, you'll have made something like this:
+# Hi! 👋 
+
+Nice to meet you! Today, we will learn how to make a web map using free and open tools and data! All you need to get started is a computer, an internet connection and some basic web skills. When you're done, you'll have made something like this:
 
 ![FINISHED MAP](https://user-images.githubusercontent.com/120452/35892857-82a1d12a-0b68-11e8-8ad0-99736757bb3a.gif)
 
