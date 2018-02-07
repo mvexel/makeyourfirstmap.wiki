@@ -4,6 +4,8 @@
 * [A Crash Course in Map-Making](http://maptime.io/pittsburgh/presentations/ndoch2015/)
 * [MapTime](http://maptime.io/lessons-resources/)
 
+HAVE FUN! -- *Martijn*
+
 # Setting up 👶 
 
 * Create a folder for your project
