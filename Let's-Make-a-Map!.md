@@ -1,9 +1,10 @@
-*Before you start*: if at any time during this workshop you feel that you need more background on things like layers, map data, coordinates, projections, geospatial file formats and much more, have a look at some of these great resources:
+*Before you start*: To be successful in this workshop, you should know that a web page consists of HTML, Javascript and CSS, and have a basic understanding of these things. [W3Schools](https://www.w3schools.com/) can help you refresh that knowledge. 
+
+If you feel that you need more background on geo things like layers, map data, coordinates, projections, geospatial file formats and much more, have a look at some of these great resources:
 
 * [MapSchool](http://mapschool.io)
 * [A Crash Course in Map-Making](http://maptime.io/pittsburgh/presentations/ndoch2015/)
 * [MapTime](http://maptime.io/lessons-resources/)
-* [W3Schools](https://www.w3schools.com/) to learn about HTML and Javascript 
 
 HAVE FUN! -- *Martijn*
 
