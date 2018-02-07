@@ -53,7 +53,7 @@ Finally, we need to wake Leaflet up and connect it to your `<div>`. Add the foll
 </script>
 ```
 
-This line of JavaScript initializes a new variable `map` and assign it a new instance of a Leaflet map object (`L.map`).
+This line of JavaScript initializes a new variable `map` and assign it a new instance of a Leaflet map object (`L.map`) that is connected to your `map_container` element.
 
 # Style 🎨 the map container
 
