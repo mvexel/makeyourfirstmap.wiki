@@ -3,7 +3,7 @@
 * [MapSchool](http://mapschool.io)
 * [A Crash Course in Map-Making](http://maptime.io/pittsburgh/presentations/ndoch2015/)
 * [MapTime](http://maptime.io/lessons-resources/)
-* [W3School](http://w3school.com/) to learn about HTML and Javascript 
+* [W3Schools](https://www.w3schools.com/) to learn about HTML and Javascript 
 
 HAVE FUN! -- *Martijn*
 
