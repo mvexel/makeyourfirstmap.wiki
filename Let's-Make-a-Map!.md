@@ -1,3 +1,9 @@
+*Before you start*: if at any time during this workshop you feel that you need more background on things like layers, map data, coordinates, projections, geospatial file formats and much more, have a look at some of these great resources:
+
+* [MapSchool](http://mapschool.io)
+* [A Crash Course in Map-Making](http://maptime.io/pittsburgh/presentations/ndoch2015/)
+* [MapTime](http://maptime.io/lessons-resources/)
+
 # Setting up 👶 
 
 * Create a folder for your project
