@@ -1,3 +1,7 @@
+Today, we will learn how to make a web map using free and open tools and data! All you need to get started is a computer, an internet connection and some basic web skills. When you're done, you'll have made something like this:
+
+![FINISHED MAP](https://user-images.githubusercontent.com/120452/35892857-82a1d12a-0b68-11e8-8ad0-99736757bb3a.gif)
+
 *Before you start*: To be successful in this workshop, you should know that a web page consists of HTML, Javascript and CSS, and have a basic understanding of these things. [W3Schools](https://www.w3schools.com/) can help you refresh that knowledge. 
 
 If you feel that you need more background on geo things like layers, map data, coordinates, projections, geospatial file formats and much more, have a look at some of these great resources:
