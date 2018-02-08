@@ -30,7 +30,6 @@ HAVE FUN! -- *Martijn*
 </head>
 <body>
 <h1>Salt Lake City Bus Stops</h1>
-<div id="map_container"></div>
 </body>
 </html>
 ```
