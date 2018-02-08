@@ -171,3 +171,8 @@ We pass a `pointToLayer` function as an option to the GeoJSON layer. This functi
 NICE!
 
 That's it for now -- I hope you had fun! Please send your comments and questions to me at m@rtijn.org - thanks!
+
+Some ideas for next steps:
+* [Learn QGIS](http://www.qgistutorials.com/en/), the open source GIS software. One of the most important desktop tools to know if you want to work with geodata.
+* [More Leaflet tutorials](http://leafletjs.com/examples.html).
+* [Many plugins](http://leafletjs.com/plugins.html) exist to enhance the functionality of Leaflet further.
