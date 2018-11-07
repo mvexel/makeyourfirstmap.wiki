@@ -76,13 +76,14 @@ This line of JavaScript initializes a new variable `map` and assign it a new ins
 
 # Adding a base layer to your map 🗺 
 
-Our map is still empty. Let's change that. We need to do two things: tell the map what location to show when we first load it, and add a at least one map layer to show.
+Our map is still empty. Let's change that.
 
-To define the initial location, add the following line to your code, right below `var map = ....`:
+We need a **base map layer** first. We will use one from [MapStack](), a nifty free tool that lets you design your own map layers. 
 
-```
-map.setView([40.7393, -111.8542], 15);
-```
+Leaflet loads map layers as small square images called tiles. Stitched together, the tiles form a seamless map. All Leaflet needs to know is the URL of the tile source. It will then figure out which tile image to load for each location and zoom level.
+
+![tiles](https://github.com/mvexel/makeyourfirstmap/blob/master/wiki-assets/tiles.jpg?raw=true)
+
 
 For our first map layer, we will use the tiles we [created in MapStack](http://mapstack.stamen.com/edit.html#terrain[invert=1,bright=-10,sat=0,tint=$550066@100,comp=color-burn]/11/37.7384/-122.5065), using a Leaflet `tileLayer`. Add this to your bottom JavaScript section, just below the `var map...` line:
 
@@ -97,6 +98,12 @@ A long line! That's because a `tileLayer` needs some pieces of information to wo
 
 * The **URL** where to look for the tile images. Leaflet uses `{z}`, `{x}` and `{y}` as placeholders for the zoom level and x/y coordinates. Leaflet will then figure out what values to put there and load the correct tile image.
 * Layer **properties**. These are technically optional and the map will load without them. To use OpenStreetMap maps, we do however need to provide *attribution*, and it's also nice to attribute Stamen for using their MapStack. We also set the maximum zoom level, so that users won't be able to zoom in to where there are no tiles.
+
+Second, we need to tell our map what location to show when we first load it. To do that, add the following line to your code, right below `var map = ....`:
+
+```
+map.setView([40.7393, -111.8542], 15);
+```
 
 Our map already looks pretty nifty! but still a little empty.
 
