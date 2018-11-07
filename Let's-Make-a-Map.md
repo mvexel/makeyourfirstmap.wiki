@@ -78,14 +78,13 @@ This line of JavaScript initializes a new variable `map` and assign it a new ins
 
 Our map is still empty. Let's change that.
 
-We need a **base map layer** first. We will use one from [MapStack](), a nifty free tool that lets you design your own map layers. 
+First, we need a **base map layer**. We will use one from [MapStack](http://mapstack.stamen.com/), a nifty free tool that lets you design your own map layers. 
 
 Leaflet loads map layers as small square images called tiles. Stitched together, the tiles form a seamless map. All Leaflet needs to know is the URL of the tile source. It will then figure out which tile image to load for each location and zoom level.
 
 ![tiles](https://github.com/mvexel/makeyourfirstmap/blob/master/wiki-assets/tiles.jpg?raw=true)
 
-
-For our first map layer, we will use the tiles we [created in MapStack](http://mapstack.stamen.com/edit.html#terrain[invert=1,bright=-10,sat=0,tint=$550066@100,comp=color-burn]/11/37.7384/-122.5065), using a Leaflet `tileLayer`. Add this to your bottom JavaScript section, just below the `var map...` line:
+For our first map layer, we will use tiles we [created in MapStack](http://mapstack.stamen.com/edit.html#terrain[invert=1,bright=-10,sat=0,tint=$550066@100,comp=color-burn]/11/37.7384/-122.5065), using a Leaflet `tileLayer`. Add this to your bottom JavaScript section, just below the `var map...` line:
 
 ```
 L.tileLayer('http://c.sm.mapstack.stamen.com/(terrain,$fff[difference],$000[@10],$fff[hsl-saturation],$550066[hsl-color])[color-burn]/{z}/{x}/{y}.png', {
@@ -96,7 +95,7 @@ L.tileLayer('http://c.sm.mapstack.stamen.com/(terrain,$fff[difference],$000[@10]
 
 A long line! That's because a `tileLayer` needs some pieces of information to work:
 
-* The **URL** where to look for the tile images. Leaflet uses `{z}`, `{x}` and `{y}` as placeholders for the zoom level and x/y coordinates. Leaflet will then figure out what values to put there and load the correct tile image.
+* The **URL** where to look for the tile images. Leaflet uses `{z}`, `{x}` and `{y}` as placeholders for the zoom level and x/y coordinates. Leaflet will then figure out what values to put there and load the correct tile image. 
 * Layer **properties**. These are technically optional and the map will load without them. To use OpenStreetMap maps, we do however need to provide *attribution*, and it's also nice to attribute Stamen for using their MapStack. We also set the maximum zoom level, so that users won't be able to zoom in to where there are no tiles.
 
 Second, we need to tell our map what location to show when we first load it. To do that, add the following line to your code, right below `var map = ....`:
