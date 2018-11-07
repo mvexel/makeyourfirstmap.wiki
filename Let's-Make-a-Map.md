@@ -63,12 +63,13 @@ This line of JavaScript initializes a new variable `map` and assign it a new ins
 
 # Style 🎨 the map container
 
-`<div>` elements don't have any size by default. In order to make our map visible, we need to give the element at least a height. We need to add a small CSS section to our page to do this:
+`<div>` elements don't have any size by default. In order to make our map visible, we need to give the element at least a height. We need to add a small CSS section to our page to do this. Let's also give it a border.
 
 ```html
 <style type="text/css">
     #map_container {
         height: 600px;
+        border: 1px solid black;
     }
 </style>
 ```
