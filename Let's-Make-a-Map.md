@@ -183,3 +183,38 @@ Some ideas for next steps:
 * [Learn QGIS](http://www.qgistutorials.com/en/), the open source GIS software. One of the most important desktop tools to know if you want to work with geodata.
 * [More Leaflet tutorials](http://leafletjs.com/examples.html).
 * [Many plugins](http://leafletjs.com/plugins.html) exist to enhance the functionality of Leaflet further.
+
+
+```
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Let's Make A Map!</title>
+</head>
+<!-- Include Leaflet style and JavaScript files -->
+<link rel="stylesheet" href="leaflet.css"></style>
+<script src="leaflet.js"></script>
+<!-- End Leaflet includes -->
+<style type="text/css">
+    #map_container {
+        height: 600px;
+        border: 1px solid black;
+    }
+</style>
+<body>
+<h1>Salt Lake City Bus Stops</h1>
+<!-- This is the div that will contain our map -->
+<div id="map_container"></div>
+<script type="text/javascript">
+    // Initialize a new Leaflet Map object
+    var map = new L.map("map_container");
+    map.setView([40.7393, -111.8542], 15); 
+    // Add a tile layer to the map
+    L.tileLayer('http://c.sm.mapstack.stamen.com/(terrain,$fff[difference],$000[@10],$fff[hsl-saturation],$550066[hsl-color])[color-burn]/{z}/{x}/{y}.png', {
+            attribution: 'Map data &copy; <a href="http://openstreetmap.org">OpenStreetMap</a> contributors. Tiles from Stamen MapStack.',
+            maxZoom: 19,
+        }).addTo(map);
+</script>
+</body>
+</html>
+```
