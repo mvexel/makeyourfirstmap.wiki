@@ -192,7 +192,7 @@ Some ideas for next steps:
     <title>Let's Make A Map!</title>
 </head>
 <!-- Include Leaflet style and JavaScript files -->
-<link rel="stylesheet" href="leaflet.css"></style>
+<link rel="stylesheet" href="leaflet.css" />
 <script src="leaflet.js"></script>
 <!-- End Leaflet includes -->
 <style type="text/css">
