@@ -41,7 +41,7 @@ Your folder should now look something like this:
 Next, we need to include the CSS (styles) and JavaScript to our page to enable Leaflet. Add this to your `head` section:
 
 ```
-<link rel="stylesheet" href="leaflet.css"></style>
+<link rel="stylesheet" href="leaflet.css">
 <script src="leaflet.js"></script>
 ```
 
